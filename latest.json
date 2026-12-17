@@ -1,6 +1,6 @@
 {
-  "version": "1.5.6",
-  "mac": "https://github.com/SergiuGabriel/pt6gb7-mmqx30fz/raw/main/downloads/Install-Reverbbbbbbbb-1.5.6-Mac.pkg",
-  "windows": "https://github.com/SergiuGabriel/pt6gb7-mmqx30fz/raw/main/downloads/Install-Reverbbbbbbbb-1.5.6-Windows.exe",
-  "notes": "Fixes the crackling: no level ceiling inside the plugin, reverb loudness normalised"
+  "version": "1.5.7",
+  "mac": "https://github.com/SergiuGabriel/pt6gb7-mmqx30fz/raw/main/downloads/Install-Reverbbbbbbbb-1.5.7-Mac.pkg",
+  "windows": "https://github.com/SergiuGabriel/pt6gb7-mmqx30fz/raw/main/downloads/Install-Reverbbbbbbbb-1.5.7-Windows.exe",
+  "notes": "Smooth End no longer freezes drum hits into a buzz; no clicks in the tail"
 }
